@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #EEE;
+    font-family: "Roboto", sans-serif;
+}
+.container{
+    max-width: 1000px;
+    background-color: rgb(212, 237, 229);
+    margin: 0 auto;
+    padding: 20px;
+}
+header{
+
+}
+.profile-image{
+    width: 100px;
+    height: 120px;
+    border: 3px solid white;
+    border-radius: 50%;
+    float: left;
+}
+.header-bio{
+    float: left;
+    padding: 30px;
+}
+h1,h2,h3,h4,h5,h6{
+    color: rgb(9, 179, 179);
+}
+.header-contact{
+    float: right;
+    padding: 30px;
+}
+.header-contact a{
+    text-decoration: none;
+    color: teal;
+    font-weight: bold;
+}
+.header-contact a:hover{
+    color: tomato;
+    text-decoration: underline;
+}
+.div-clear{
+    clear: both;
+}
+hr{
+    border: 3px solid black;
+    width: 100%;
+    margin: 20px auto;
+    border-bottom: none;
+}
+#personal-info{
+  
+}
+.content{
+   margin-bottom: 30px;
+}
+.left-div{
+   width: 30%;
+   float: left;
+}
+.right-div{
+  width: 70%;
+  float: left;
+}
+#personal-info p {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+#personal-info i {
+  margin-right: 8px;
+  color: #007bff;
+}
+.common-hr{
+    border: 1px solid black;
+    border-bottom: none;
+    width: 100%;
+    margin: 20px auto;
+}
+#work-info p {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+#work-info i {
+  margin-right: 8px;
+  color: #007bff;
+}
+#skills-info p {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+#skills-info i {
+  margin-right: 8px;
+  color: #007bff;
+}
+#activities-info p {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+#activities-info i {
+  margin-right: 8px;
+  color: #007bff;
+}
+#education-info p {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+#education-info i {
+  margin-right: 8px;
+  color: #007bff;
+}
+.edu-template-left{
+  width: 45%;
+  float: left;
+}
+.edu-template-right{
+  width: 45%;
+  float: right;
+}
+#hobbies-info p {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+#hobbies-info i {
+  margin-right: 8px;
+  color: #007bff;
+}
+.ref-template-left{
+  width: 45%;
+  float: left;
+}
+.ref-template-right{
+  width: 45%;
+  float: right;
+}
+#reference-info p {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+#reference-info i {
+  margin-right: 8px;
+  color: #007bff;
+}
+
+.bottom-container{
+  background-color: black;
+  text-align: center;
+  padding: 10px;
+}
+.bottom-container a{
+  color: white;
+  text-decoration: none;
+  margin: 20px;
+}
+.bottom-container p{
+  color: white;
+  margin-top: 20px;
+}
+.bottom-container a:hover{
+  text-decoration: underline;
+  color: tomato;
+}
+.bottom-container i {
+  margin-right: 6px;
+  color: #007bff;
+}
